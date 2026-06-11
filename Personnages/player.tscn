@@ -303,3 +303,6 @@ frame_progress = 0.109284565
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=438013913]
 position = Vector2(0, 8)
 shape = SubResource("RectangleShape2D_dq2ox")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1523906294]
+zoom = Vector2(4, 4)
